@@ -9,3 +9,6 @@ There are executables for Windows and Linux in the bin folder and I'm figuring o
 ## Build From Source
 Make sure that you have all the dependencies listed in the <a href="https://github.com/DanDovhun/BudgetManager/blob/master/README.md">README.md</a> installed. You will need some patience with Fyne.io if you're !using Linux. 
 After everything is set and done, open terminal, go to the BudgetManager directory and type in `make build`. This will create a new binary file in the _bin_ folder.
+
+## Screenshots
+See screenshots <a href="https://github.com/DanDovhun/BudgetManager/wiki/Screenshots">Here</a>
